@@ -26,3 +26,19 @@ console.log("🚀 ~ hot:", hot)
 hot.forEach((member, i) => {
   console.log(`(${i}번째멤버:${member}) 🤩`)
 })
+
+// 자주 사용되는 배열함수
+//  map: 기존배열을 조작하여 새로운 배열 리턴
+
+const receneMembers = ["wony", "liv", "minami", "may", "zena"]
+
+const emojiMembers = receneMembers.map((member) => `${member}😘`
+)
+console.log("🚀 ~ receneMembers:", receneMembers)
+console.log("🚀 ~ emojiMembers:", emojiMembers)
+
+//filter: 배열안 요소 중 특정 조건을 만족하는 요소들을 묵어서 새로운 배열로 리턴
+
+// 이름이 4글자 이상인 멤버만 필터링
+const filteredMembers = receneMembers.filter((member) => member.length >= 10)
+console.log("🚀 ~ filteredMembers:", filteredMembers)
