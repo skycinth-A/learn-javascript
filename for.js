@@ -42,3 +42,44 @@ console.log("🚀 ~ emojiMembers:", emojiMembers)
 // 이름이 4글자 이상인 멤버만 필터링
 const filteredMembers = receneMembers.filter((member) => member.length >= 10)
 console.log("🚀 ~ filteredMembers:", filteredMembers)
+
+//find: 배열안 요소 중 특정조건 만족하는 요소 리턴/
+// 없으면 undefined 리턴
+
+const findMember = receneMembers.find((member) => member.length >=4)
+console.log("🚀 ~ findMember:", findMember)
+
+
+/**
+ * some/every: 배열안 요소 중 특정 조건 만족하는 요소 있는지 여부 리턴
+ *  - some: 배열 요소 중 하나라도 조건 만족 시 true, 그렇지 않으면 false 리턴
+ *  - every: 배열 모든 요소가 조건 만족해야 true, 그렇지 않으면 false 리턴
+ */
+
+const someMember = receneMembers.some((member) => member.length >=4)
+console.log("🚀 ~ someMember:", someMember)
+
+const everyMember = receneMembers.every((member) => member.length >=4)
+console.log("🚀 ~ everyMember:", everyMember)
+
+
+// spread syntax: 배열이나 객체를 개별 요소로 분해하거나 결합할 때 사용
+
+// 배열 복사, 배열 값 추가
+const copyReceneMembers = ["후츠릿", ...receneMembers]
+console.log("원본", receneMembers)
+console.log("🚀 ~ copyReceneMembers:", copyReceneMembers)
+
+// 배열 결합
+const allArr = [...animals, ...receneMembers]
+const bundleArr = [animals, receneMembers]
+console.log("🚀 ~ bundleArr:", bundleArr)
+console.log("🚀 ~ allArr:", allArr)
+
+
+const users = [{
+  username: "wony",
+  userage: 20
+}]
+
+users.filter(user => user.username === "woney1")

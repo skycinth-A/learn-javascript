@@ -77,5 +77,9 @@ if (!userInput) {
 }
 console.log("값이 비어있습니다. 입력해주세요")
 
+const mon = "월요일"
+const tue = "화요일";
+
+
 
 console.log("조건문 끝!")

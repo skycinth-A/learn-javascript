@@ -24,5 +24,3 @@ const player = {
 // 플레이어 티어 가져오기
 const playerTier = player.tier
 console.log("🚀 ~ playerTier:", playerTier)
-
-for(let i=0; i >10; i++){console.log(i, '번째실행')}
